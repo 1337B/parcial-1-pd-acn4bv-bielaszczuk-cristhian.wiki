@@ -1,4 +1,3 @@
-# 3 – Informe de pantallas
 
 ## MOCKS SCREENS
 > Mock:
